@@ -1,0 +1,259 @@
+! Title: Dean's Filters
+! Expires: 6 hours
+site,com,net,tv,org,xyz,top,cc,me,io,to,co,info,biz,live,online,club,fun,click,link,shop,pro,one,world,space,icu,vip,win,life,app,dev,stream,video,movie,movies,media,show,watch,zone,plus,run,art,cloud,store,tech,work,mobi,asia,kr,jp,us,uk,ru,su,in,ai,is,la,im,ws,gg,so,sh,ac,am,at,be,bz,ch,cz,eu,fi,id,ly,mx,nl,nu,ph,pm,pw,re,ro,sc,si,sx,tk,tw,vc,ve,ws,yt##+js(brave-fix)
+site,com,net,tv,org,xyz,top,cc,me,io,to,co,info,biz,live,online,club,fun,click,link,shop,pro,one,world,space,icu,vip,win,life,app,dev,stream,video,movie,movies,media,show,watch,zone,plus,run,art,cloud,store,tech,work,mobi,asia,kr,jp,us,uk,ru,su,in,ai,is,la,im,ws,gg,so,sh,ac,am,at,be,bz,ch,cz,eu,fi,id,ly,mx,nl,nu,ph,pm,pw,re,ro,sc,si,sx,tk,tw,vc,ve,ws,yt##+js(set, navigator.userAgentData, undefined)
+! ===== 기존 필터 =====
+###SITE_HEADER > .YmWgf4 > .XgJ1FR
+###img_comp-mhko8ilg
+###comp-mhko8ilg > .apPOZK
+###img_comp-mhko8im11
+###comp-mhko8im11 > .apPOZK
+###comp-mhko8ilg
+###comp-mhko8im11
+###img_comp-mhko8ilz2
+###comp-mhko8ilz2 > .apPOZK
+###comp-mhko8ilz2
+###img_comp-mhko8imf1
+###comp-mhko8imf1 > .apPOZK
+###comp-mhko8imf1
+###comp-mhko8im44 > .font_8.wixui-rich-text__text
+###img_comp-mhko8ima2
+###comp-mhko8ima2 > .apPOZK
+###comp-mhko8ima2
+###img_comp-mhko8imk1
+###comp-mhko8imk1 > .apPOZK
+###comp-mhko8imk1
+###img_comp-mhko8imd1
+###comp-mhko8imd1 > .apPOZK
+###comp-mhko8imd1
+###img_comp-mhko8iml5
+###comp-mhko8iml5 > .apPOZK
+###comp-mhko8iml5
+###dvhidden
+! ===== 주소월드 =====
+##.at-container.widget-index .rainbow-text
+##.at-container.widget-index .momomomomo
+##.at-container.widget-index .link_box01.main_d_bn
+! ===== 기존 필터 =====
+###dnsguide-modal-overlay
+##.notice > [href*="/s/tvwiki_link"]
+###bannerList
+###bo_v > ul:nth-of-type(1)
+##[href*="/s/tvmon_noti"]
+##.partner-inner
+###img_row_container
+##.col-md-12.mobile-banner
+###banner_21_img
+###banner-list
+##[src*="/theme/basic/img/banner/shorts_banner.jpg"]
+##[src*="/theme/basic/img/banner/long_2.jpg"]
+##.main-box.main-banner-box > [href*="/code/avav"]
+##.main-box.main-banner-box
+##[src*="/imgs/tra_600.gif"]
+##[src*="/imgs/daon_600.gif"]
+##[src*="/imgs/tra_300.jpg"]
+##div.main-box:nth-of-type(1)
+###header_banner > [src*="/banners/topgirl/20260824sibabet.gif"]
+###header_banner > [src*="/banners/topgirl/20241016fulppadda.gif"]
+##.content_col > div.row:nth-of-type(2) > .col.text-center.mx-auto.px-0.pb-2.ban_shuffle
+##.m-4.px-4.container.mx-auto.space-y-12 > .flex.flex-wrap.justify-center
+##div.mb-3.mt-3.container.mx-auto.space-y-12:nth-of-type(1) > .flex.flex-wrap.justify-center
+##div.mb-2.mt-2.md\:mb-1.md\:mt-1.container.mx-auto:nth-of-type(3) > .grid.grid-cols-1.gap-2
+##.cta-list-grid
+##div.mb-2.mt-2.md\:mb-1.md\:mt-1.container.mx-auto:nth-of-type(7) > .grid.grid-cols-1.gap-2
+##.col-md-9.order-md-2.na-col > div:nth-of-type(2)
+##[src*="/data/file/admin_banner/95e050b91bc396b24242e2b21868323e_f8hbRpSy_ff8b2b7d85b09eefaa3d1162b567621dcbbd7e01.gif"]
+##.mstyle > .grid.grid-mini
+##.bstyle > .grid.grid-mini
+###main-banner-3 > .vstyle > .grid.grid-mini > .grid-12 > [href*="/bbs/banner_click.php"] > .full
+###main-banner-4 > .vstyle > .grid.grid-mini > .grid-12 > [href*="/bbs/banner_click.php"] > .full
+##.sidebar-ads.view-bottom-banners
+###video-player-area > div:nth-of-type(3)
+###video-player-area > div:nth-of-type(4)
+###video-player-area > div:nth-of-type(5)
+##.middle-banner
+##div.tobox.mh.border0:nth-of-type(2) > [href*="/blacktv45"] > [src*="/theme/BlackTv/img/m_banner02.gif"]
+##[src*="/theme/BlackTv/img/m_banner03.gif"]
+###mdiv2
+##[src*="images/main_visual.jpg"]
+##.main_domain
+##.lft_cst
+###episodes > section:nth-of-type(1)
+##.vw-main > section:nth-of-type(1)
+##.vw-main > section:nth-of-type(2)
+##main.container > section:nth-of-type(1) > button:nth-of-type(1)
+###main-banner-view
+##[src*="/data/file/admin_banner/95e050b91bc396b24242e2b21868323e_os3CMD2a_f01f123cdf0f0969baac934fc4e93ea6f796ba63.gif"]
+##.hezuo_div1
+###advertiseMain > .pp-wrap:has(a img)
+##div.bj.br.card.border-shadow:nth-of-type(1):not(:has(.vod-search-list))
+##[src*="/pp3/2026-07-22/1784717630307346815.jpg"]
+##[src*="/pp3/2026-07-22/1784717534463946814.jpg"]
+##div.line-notice:nth-of-type(1)
+##div.banners_area:nth-of-type(3)
+##div.banners_area:nth-of-type(1)
+##.container.topbar__inner.row-between
+##.gl-bnr.is-mo
+##.bn_inner
+##.rk_inner > .rk_notice
+##.rk_guide_in
+##.jbanner-normal-section
+##.tg_bar
+##.vw_ads
+##[src*="/theme/basic/img/banner/long_2_m.jpg"]
+##[src*="/theme/basic/img/banner/shorts_banner_m.jpg"]
+##[src*="/imgs/highcookie.webp"]
+###site-banner-4
+##[src*="/theme/mseo/img/banner/long_5_m_still.png"]
+##.partner-banner-grid
+##.partner-banner-long-mobile
+##.grid.items-start.gap-2.md\:gap-4.grid-cols-2.md\:grid-cols-4
+##.pt-14.md\:pt-16 > .relative.w-full.bg-black > a.block.w-full > .block.h-auto.w-full
+##.reader-canvas > aside.relative.w-full.bg-black:nth-of-type(1) > a.block.w-full > .block.h-auto.w-full
+##.banner-grid
+##.webtoon-details
+! ===== 툰코 =====
+##.bn.bnt
+! ===== 블랙툰 =====
+##a[href] > img[src*=".gotubex.com/"]
+! ===== 티비위키 =====
+##.notice > [href*="/tvwiki_ott"]
+! ===== 탑걸 =====
+topgirl.co##.custom-button
+topgirl.co##.custom-button2
+! ===== 블랙툰 =====
+##div.container.banner.mt-2:nth-of-type(4)
+##div.container.banner.mt-2:nth-of-type(6) > .alert.alert-danger.alert-dismissible.fade.show
+##div.container.banner.mt-2:nth-of-type(7) > .alert.alert-danger.alert-dismissible.fade.show
+##div.container.mt-2:nth-of-type(3) > .row.list-item > .container.banner.mt-2
+##.container.banner.mt-2.mb-2
+! ===== 뉴툰 =====
+##.text-ads > [href*="/ntoon8"]
+##[href*="zh.stripchat.io/girls/chinese"]
+! ===== 뉴엑스툰 =====
+##.flex.h-10.items-center.gap-2.rounded-lg.border.border-line.bg-soft.px-3.transition-colors.hover\:bg-soft-hover
+###event-link
+! ===== 별툰 =====
+##.webtoon-body2 > .webtoon-ads
+! ===== 늑대닷컴 =====
+##.top-banner > .group > ul > li > a > img
+! ===== OOTV =====
+##[id^="container-"] > .break-mobile > a > img[src*="/pp3/"]
+! ===== BBTV =====
+##div.el-col.el-col-24.el-col-xs-24.el-col-sm-12.el-col-md-12.el-col-lg-8:has(> a > .el-image > .el-image__inner)
+##div.el-col.el-col-24.el-col-xs-12.el-col-sm-6.el-col-md-6.el-col-lg-4:has(> a > .el-image > .el-image__inner)
+! ===== 자딸 팝업 =====
+###popupBannerModal
+! ===== YASKOREA =====
+##.row.top-ad-padding a[target="_blank"]:has(> img)
+! ===== 야툰 팝업 및 스크롤 잠금 해제 =====
+asia###siteRenewalPopup.site-popup-overlay
+asia##body:has(#siteRenewalPopup:not([hidden])):style(overflow-y: auto !important;)
+! ===== TV룸 영상 상단 광고 =====
+###mq-notice
+! ===== 무비킹 영상 하단 광고 =====
+##div.text-center.banner_l:has(> a[href*="/banner/"] > .w-100)
+! ===== BBTV 영상 재생 전 5초 광고 =====
+##.video-box > #adMask.ad-mask
+! ===== 티비몬 영상 하단 광고 =====
+##.banner-area:has(> .banner-item.mobile-banner)
+! ===== XVideos 오피가이드 배너 =====
+##a[href*="opga" i]:has(> .mobile-img)
+! ===== 야모아 팝업 광고 =====
+###ad_777
+###ad_780
+###ad_781
+###ad_1036
+! ===== 자딸 배너 광고 =====
+##.bstyle > .grid.grid-mini
+! ===== 야코 배너 광고(위험도 보통) =====
+##.banner2
+! ===== AVSEE 12시간 팝업 공지 차단 =====
+##.hd_pops:has(.hd_pops_reject[class~="12"])
+! ===== AV19 긴급 대피소 팝업 =====
+##:is(div,section)[class*="pop" i]:has(a[href*="t.me/s/av19link"]):has(button)
+##:is(div,section)[id*="pop" i]:has(a[href*="t.me/s/av19link"]):has(button)
+##.premium-banner-1
+##.pch.text-notice
+티비위키 대피소 PC용 차단
+##a[href*="t.me/tvwiki"]
+! ===== 티비위키2 배너 광고 =====(보통)
+##.feature-grid > ul
+! ===== 티비톡 배너 광고 =====
+##.site-banner-grid
+##.site-channel
+##.tv-line-ads
+! ===== TV룸 공지 영역(보통) =====
+##div.line-notice:nth-of-type(2)
+! ===== 토끼 배너 광고(보통) =====
+##div:nth-of-type(3) > section:has(button:nth-of-type(28)):has(img[src*="apitk.peertrk.com/board_uploads/"])
+! ===== 토끼 랜덤 배너 광고(보통) =====
+##:is(a,button):has(img[src*="apitk.peertrk.com/board_uploads/"])
+! ===== 야동파티 배너 광고 =====
+##.yd-top-banners
+##.yd-shelter
+##.yd-line-ads
+! ===== AV쏘걸 배너 광고 =====
+##.sg-tg-bar
+##.below-header-ads
+##.sg-line-ads
+! ===== 밍키 배너 광고 =====
+##.mk-shelter
+##body:has(.mk-line-ads) .gp
+##.mk-line-ads
+##.gp:has(img[src*="/theme/movie/img/banners/"])
+! ===== 짭플릭스 배너 광고 =====
+###advertiseMain a:has(> img[src*="img.smartnote.blog/pp3/"])
+###advertiseMain img[src*="img.smartnote.blog/pp3/"]
+! ===== 콕콕티비 팝업 광고 =====
+###cpb-popup-banners
+
+! ===== 티비몬 상단 배너 광고 =====
+||apisvc11.com/data/banner/$image
+##.banner_wrap2[data-tvm-persist="banners"]
+
+! ===== 야동투어 팝업 광고 및 스크롤 잠금 해제 =====
+###notice-modal
+###spotlight-deck
+##html:has(#notice-modal, #spotlight-deck):style(overflow-y: auto !important;)
+##body:has(#notice-modal, #spotlight-deck):style(overflow-y: auto !important;)
+! ===== 야동투어 영상 전 5초 광고 =====
+||media.goatanalytics.xyz/videos/$media
+
+! ===== 무비킹 팝업 광고 및 스크롤 잠금 해제 =====
+##.popup_warp:has(> .popup_frame[data-close-hours])
+##.popup_frame[id^="popup_id_"][data-close-hours]
+##html:has(.popup_warp > .popup_frame[data-close-hours]):style(overflow-y: auto !important;)
+##body:has(.popup_warp > .popup_frame[data-close-hours]):style(overflow-y: auto !important;)
+
+! ===== 늑대닷컴 팝업 광고 및 스크롤 잠금 해제 =====
+##body:has(a[href*="t.me/wolftoon"], a[href*="t.me/s/wfwf"]) #popup-overlay.popup-overlay
+###popup-overlay.popup-overlay:has(> .popup-box img[src*="iabn101.net/"])
+##html:has(#popup-overlay.popup-overlay > .popup-box a[href*="t.me/s/wfwf"], #popup-overlay.popup-overlay > .popup-box img[src*="iabn101.net/"]):style(overflow-y: auto !important;)
+##body:has(#popup-overlay.popup-overlay > .popup-box a[href*="t.me/s/wfwf"], #popup-overlay.popup-overlay > .popup-box img[src*="iabn101.net/"]):style(overflow-y: auto !important;)
+
+! ===== 툰코 대피소(주소 안내) 팝업 및 스크롤 잠금 해제 =====
+###tkpopOv.tkpop-overlay
+##html:has(#tkpopOv.tkpop-overlay):style(overflow-y: auto !important;)
+##body:has(#tkpopOv.tkpop-overlay):style(overflow-y: auto !important;)
+
+! ===== 뉴엑스툰 5초 스폰서 커버 광고 =====
+##.mobile-cover-ad[data-mobile-cover-ad]
+##a[href*="/ads/"][href*="placement=cover"]
+
+! ===== 펀비 대피소(주소 안내) 팝업 및 스크롤 잠금 해제 =====
+###fbpopOv.fbpop-overlay
+##html:has(#fbpopOv.fbpop-overlay):style(overflow-y: auto !important;)
+##body:has(#fbpopOv.fbpop-overlay):style(overflow-y: auto !important;)
+
+! ===== 늑대닷컴2(wftoon) 팝업 및 오버레이 =====
+##.modal-wrapper:has(.modal-content)
+##.modal-overlay[data-modal-close]
+##div#pop-content
+
+! ===== AV19 긴급대피소 팝업 전역 차단 =====
+###av19EmergencyLayer.av19-emergency-layer
+##.av19-emergency-layer.is-visible
+
+!야코 텔레그램 팝업
+###yako-telegram-modal
