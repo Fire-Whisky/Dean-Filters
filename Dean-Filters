@@ -257,3 +257,6 @@ asia##body:has(#siteRenewalPopup:not([hidden])):style(overflow-y: auto !importan
 
 !야코 텔레그램 팝업
 ###yako-telegram-modal
+
+! ===== 메가티비 공식 주소 팝업 방지 =====
+com##+js(json-prune-fetch-response, guide.popup, guide.source guide.telegram heroes sections.drama, propsToMatch, url:/api/v1/home)
