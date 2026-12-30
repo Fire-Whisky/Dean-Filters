@@ -251,9 +251,7 @@ asia##body:has(#siteRenewalPopup:not([hidden])):style(overflow-y: auto !importan
 ##.modal-overlay[data-modal-close]
 ##div#pop-content
 
-! ===== AV19 긴급대피소 팝업 전역 차단 =====
-###av19EmergencyLayer.av19-emergency-layer
-##.av19-emergency-layer.is-visible
+
 
 !야코 텔레그램 팝업
 ###yako-telegram-modal
